@@ -1,0 +1,23 @@
+/* style.css - Study Efficiency Tracker Frontend Stylesheet
+   Loaded by app.py via load_css() - ALL styling is here, none in Python */
+
+.card { background:#fff; border-radius:14px; padding:20px 18px; text-align:center; box-shadow:0 2px 14px rgba(0,0,0,.07); margin-bottom:14px; }
+.card-value { font-size:2.4rem; font-weight:700; margin:6px 0; }
+.card-label { font-size:.8rem; color:#999; text-transform:uppercase; letter-spacing:1px; }
+.card-sub { font-size:.78rem; color:#bbb; }
+.green { color:#2ecc71; } .red { color:#e74c3c; } .blue { color:#3498db; } .orange { color:#f39c12; }
+.pill-live { display:inline-block; padding:4px 12px; border-radius:20px; background:#d5f5e3; color:#1a6a3a; font-weight:700; font-size:.85rem; }
+.pill-offline { display:inline-block; padding:4px 12px; border-radius:20px; background:#fdecea; color:#922b21; font-weight:700; font-size:.85rem; }
+.pill-social { background:#ffe0de; color:#c0392b; }
+.pill-study { background:#d5f5e3; color:#1a6a3a; }
+.pill-other { background:#eee; color:#555; }
+.sec { font-size:1.25rem; font-weight:700; color:#2c3e50; border-left:4px solid #3498db; padding-left:10px; margin:22px 0 10px; }
+.box-good { background:linear-gradient(135deg,#11998e,#38ef7d); color:#fff; border-radius:10px; padding:14px 18px; margin:8px 0; }
+.box-warn { background:linear-gradient(135deg,#f093fb,#f5576c); color:#fff; border-radius:10px; padding:14px 18px; margin:8px 0; }
+.box-info { background:linear-gradient(135deg,#667eea,#764ba2); color:#fff; border-radius:10px; padding:14px 18px; margin:8px 0; }
+.live-bar { background:#1a1a2e; border-radius:10px; padding:14px 20px; color:#eee; font-size:.9rem; margin-bottom:16px; }
+.live-app { font-size:1rem; font-weight:600; color:#fff; }
+.live-label { font-weight:700; }
+.live-dot { display:inline-block; width:10px; height:10px; background:#2ecc71; border-radius:50%; animation:pulse 1.4s infinite; margin-right:6px; vertical-align:middle; }
+@keyframes pulse { 0%{box-shadow:0 0 0 0 rgba(46,204,113,.7)} 70%{box-shadow:0 0 0 8px rgba(46,204,113,0)} 100%{box-shadow:0 0 0 0 rgba(46,204,113,0)} }
+#MainMenu { visibility:hidden; } footer { visibility:hidden; }
