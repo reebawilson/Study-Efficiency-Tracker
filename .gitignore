@@ -221,3 +221,33 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Study Efficiency Tracker
+
+# Database files
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Active sessions
+active_parent.json
+active_session.json
+modal_state.json
+tracker_status.json
+
+# Tracker process
+*.pid
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment and credentials
+.env
+venv/
+.venv/
+.streamlit/secrets.toml
+
+# Log files
+*.log
