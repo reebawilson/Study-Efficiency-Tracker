@@ -151,8 +151,6 @@ Developed as a B.Tech CSE mini-project at College of Engineering Adoor, APJ Abdu
 
 - [Reeba Wilson](https://github.com/reebawilson)
 - [Richin Dev S](https://github.com/Richindev)
-- Rohan A Reji
-- Shamil Ahmed E K
 
 <!--
 ## Screenshots
